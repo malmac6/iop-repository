@@ -19,7 +19,12 @@ int main()
         int n;
         cout << "Podaj liczbe: ";
         cin >> n;
-        cout << n;
+        if(n <= 0) {
+                cout << "Wprowadzona liczba nie jest dodatnia." << endl;
+                return 0;
+        }
+
+	cout << n;
         if(czy_pierwsza(n))
 	{
                 cout << "(liczba pierwsza)";
