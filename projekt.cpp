@@ -1,10 +1,34 @@
 #include <iostream>
 using namespace std;
 
-int main() 
+bool czy_pierwsza(int n)
 {
-    int n;
-    cin >> n;
-    cout << n << endl;
-    return 0;
+        if(n <= 1) return false;
+        for(int i = 2; i*i <= n; i++)
+        {
+                if((n % i) == 0)
+                {
+                        return false;
+                }
+        }
+        return true;
+}
+
+int main()
+{
+        int n;
+        cout << "Podaj liczbe: ";
+        cin >> n;
+        cout << n;
+        if(czy_pierwsza(n))
+	{
+                cout << "(liczba pierwsza)";
+	}
+        else
+	{
+                cout << "(nie jest liczba pierwsza)";
+        }
+	cout << endl;
+
+        return 0;
 }
